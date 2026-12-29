@@ -1,0 +1,15 @@
+.gradle/
+.kotlin/
+build/
+app/build/
+local.properties
+*.iml
+.idea/
+
+# Android build artifacts & signing (never commit keys or APKs)
+*.apk
+*.aab
+*.jks
+*.keystore
+*.ks
+signing-configs/
